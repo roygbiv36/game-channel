@@ -1,0 +1,18 @@
+{
+  "owner": "roygbiv36",
+  "topic": "game-channel",
+  "games": [
+    { "id": "tansy", "repo": "tansy-runaway-pumpkin", "title": "Tansy and the Runaway Pumpkin", "lines": ["Tansy", "and the Runaway", "Pumpkin"], "says": "A pony, a pumpkin and seven worlds in between.", "colour": "#ff8a1f", "ink": "#3a1030", "pale": "#fff0cf", "font": "Chango",
+      "pad": [["ls", "Run"], ["rs", "Look round"], ["a", "Jump, hold to glide"], ["x", "Stomp"], ["rb", "Gallop"], ["start", "Pause"]],
+      "keys": [["W A S D", "Run"], ["Drag", "Look round"], ["Space", "Jump, hold to glide"], ["E", "Stomp"], ["Shift", "Gallop"], ["Esc", "Pause"]] },
+    { "id": "strike", "repo": "strike-a-light", "title": "Strike a Light", "lines": ["Strike", "a Light"], "says": "Lead a crowd of candles across a sleeping feast.", "note": "Early build", "colour": "#ffb52e", "ink": "#1c0604", "pale": "#ffe9b0", "font": "New Rocker",
+      "pad": [["ls", "Run"], ["rs", "Look round"], ["a", "Jump, hold to float"], ["x", "Throw a candle"], ["b", "Whistle them back"], ["start", "Pause"]],
+      "keys": [["W A S D", "Run"], ["Q E", "Look round"], ["Space", "Jump, hold to float"], ["Click", "Throw a candle"], ["R", "Whistle them back"], ["Esc", "Pause"]] },
+    { "id": "tilled", "repo": "tilled", "title": "Tilled", "lines": ["Tilled"], "says": "Claim the land, plant it, and sell the harvest first.", "colour": "#d9c04a", "ink": "#20160a", "pale": "#fbf3cf", "font": "Cinzel",
+      "pad": [["dpad", "Choose"], ["a", "Select"], ["b", "Cancel"], ["ls", "Walk the board"], ["rs", "Turn the view"], ["y", "Market"], ["lb", "Farm ledger"], ["rt", "End turn"], ["start", "Settings"]],
+      "keys": [["Click", "Select"], ["Drag", "Move the board"], ["Shift drag", "Turn the view"], ["Wheel", "Closer, further"], ["Esc", "Cancel"]] },
+    { "id": "machine", "repo": "rube-goldberg", "kind": "film", "film": "machine.mp4", "title": "The Lamp-Lighting Machine", "lines": ["The", "Lamp-Lighting", "Machine"], "says": "One marble, a great deal of bother, and a lamp.", "note": "Film", "colour": "#e39a4b", "ink": "#1a0f08", "pale": "#f6e2bd", "font": "Sancreek",
+      "pad": [["a", "Pause"], ["dpad", "Skip back or on"], ["b", "Back to the channel"]],
+      "keys": [["Space", "Pause"], ["\u2190 \u2192", "Skip back or on"], ["Esc", "Back to the channel"]] }
+  ]
+}
