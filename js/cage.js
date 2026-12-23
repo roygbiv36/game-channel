@@ -3,7 +3,7 @@ import { ways } from './ways.js';
 const HOLD = 620, still = () => ({ pressed: false, touched: false, value: 0 });
 export class Cage {
   constructor(box, game, src, on) { this.box = box; this.game = game; this.on = on; this.frozen = false; this.lost = 0; this.vol = 1; this.held = new Map(); this.late = new Map(); this.ctxs = new Set(); this.media = new Set(); this.keysHeld = new Set(); this.hold = 0; this.errors = 0; this.lone = {}; this.taps = {}; this.way = ways(game);
-    const f = this.f = document.createElement('iframe'); f.allow = 'gamepad; fullscreen; autoplay; keyboard-lock'; f.title = game.title; f.tabIndex = -1; box.append(f); try { this.fit(f.contentWindow); } catch { } f.addEventListener('load', () => { this.loaded = performance.now(); }); f.src = src; this.watch(); }
+    const f = this.f = document.createElement('iframe'); f.allow = 'gamepad; fullscreen; autoplay'; f.title = game.title; f.tabIndex = -1; box.append(f); try { this.fit(f.contentWindow); } catch { } f.addEventListener('load', () => { this.loaded = performance.now(); }); f.src = src; this.watch(); }
   get w() { try { return this.f.contentWindow?.document ? this.f.contentWindow : null; } catch { return null; } }
   /** a page inside can move on to another page: whenever the window is a new one, fit it out again */
   watch() { clearInterval(this.eye); this.eye = setInterval(() => { const w = this.w; if (!w || w.location.href === 'about:blank') return; if (!w.__cage) this.fit(w); if (w.document !== this.doc) { this.doc = w.document; this.ears(w); } }, 8); }
