@@ -1,7 +1,20 @@
 # Game Channel
 
-Every game on one page, always the newest build: https://roygbiv36.github.io/game-channel/
+Every game on one page, always the newest build.
+
+**Open it: https://roygbiv36.github.io/game-channel/**
 
 Made for a controller, and works with a keyboard, a mouse or a touch screen. In a game, hold Start (or hold Esc, or use the tab at the top of the screen) for the channel's menu. It opens over every game, whatever the game is doing.
 
 To put another game on: give its repository the topic `game-channel` and turn on its Pages. A place in `games.json` gives it a picture, a colour and a list of controls.
+
+## The games
+
+| | | Page | Repo |
+|---|---|---|---|
+| **Maud Goes to Sea** | An old goatherd, and the hill that gets up and copies her. Two of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
+| **Tansy and the Runaway Pumpkin** | A 3D pony adventure in seven worlds, with short film scenes | [Play](https://roygbiv36.github.io/tansy-runaway-pumpkin/) | [tansy-runaway-pumpkin](https://github.com/roygbiv36/tansy-runaway-pumpkin) |
+| **Strike a Light** | One small candle, one very large house, seven worlds | [Play](https://roygbiv36.github.io/strike-a-light/) | [strike-a-light](https://github.com/roygbiv36/strike-a-light) |
+| **Tilled** | A farming strategy board game with a 3D board | [Play](https://roygbiv36.github.io/tilled/) | [tilled](https://github.com/roygbiv36/tilled) |
+| **Loose Ends** | A paper octopus with her string cut, and eight islands to tie back together | [Play](https://roygbiv36.github.io/loose-ends/) | [loose-ends](https://github.com/roygbiv36/loose-ends) |
+| **The Lamp-Lighting Machine** | An animated old-time machine that lights one lamp | [Watch](https://roygbiv36.github.io/rube-goldberg/) | [rube-goldberg](https://github.com/roygbiv36/rube-goldberg) |
