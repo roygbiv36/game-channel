@@ -12,7 +12,7 @@ To put another game on: give its repository the topic `game-channel` and turn on
 
 | | | Page | Repo |
 |---|---|---|---|
-| **Maud Goes to Sea** | An old goatherd, and the hill that gets up and copies her. Three of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
+| **Maud Goes to Sea** | An old goatherd, a small round monk who sings, and the hill that gets up and copies them. Three of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
 | **Tansy and the Runaway Pumpkin** | A 3D pony adventure in seven worlds, with short film scenes | [Play](https://roygbiv36.github.io/tansy-runaway-pumpkin/) | [tansy-runaway-pumpkin](https://github.com/roygbiv36/tansy-runaway-pumpkin) |
 | **Strike a Light** | One small candle, one very large house, seven worlds | [Play](https://roygbiv36.github.io/strike-a-light/) | [strike-a-light](https://github.com/roygbiv36/strike-a-light) |
 | **Tilled** | A farming strategy board game with a 3D board | [Play](https://roygbiv36.github.io/tilled/) | [tilled](https://github.com/roygbiv36/tilled) |
