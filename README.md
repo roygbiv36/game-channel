@@ -12,7 +12,7 @@ To put another game on: give its repository the topic `game-channel` and turn on
 
 | | | Page | Repo |
 |---|---|---|---|
-| **Heirloom** | An old apple farm in the Hudson Valley. Early look: the first orchard is open | [Play](https://roygbiv36.github.io/heirloom/) | [heirloom](https://github.com/roygbiv36/heirloom) |
+| **Heirloom** | An old apple farm in the Hudson Valley. Early look: a whole day on the farm is open | [Play](https://roygbiv36.github.io/heirloom/) | [heirloom](https://github.com/roygbiv36/heirloom) |
 | **Maud Goes to Sea** | An old goatherd, a small round monk who sings, and the hill that gets up and copies them. Three of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
 | **Tansy and the Runaway Pumpkin** | A 3D pony adventure in seven worlds, with short film scenes | [Play](https://roygbiv36.github.io/tansy-runaway-pumpkin/) | [tansy-runaway-pumpkin](https://github.com/roygbiv36/tansy-runaway-pumpkin) |
 | **Strike a Light** | One small candle, one very large house, seven worlds | [Play](https://roygbiv36.github.io/strike-a-light/) | [strike-a-light](https://github.com/roygbiv36/strike-a-light) |
