@@ -4,7 +4,9 @@ const spring = (t, w = 13, d = 5.5) => t <= 0 ? 0 : 1 - exp(-d * t) * cos(w * t)
 const sheet = (w, h) => { const c = document.createElement('canvas'); c.width = max(1, Math.ceil(w)); c.height = max(1, Math.ceil(h)); return c; };
 /** where every letter of a line falls */
 const spell = (x, text) => [...text].map((ch, i) => ({ ch, x: x.measureText(text.slice(0, i)).width, w: x.measureText(ch).width }));
-class Art { constructor(g, W, H) { this.g = g; this.W = W; this.H = H; const u = this.u = min(W / 100, H / 56.25) * (W < H ? 1.9 : 1); this.m = u * 4.2; this.a = u * min(1, (W - u * 7) / (u * 72)); this.B = H - (W < H ? u * 9 : 0); this.glow = [0, 0, 0, 0]; this.gc = [1, .6, .2]; this.make?.(); } }
+/** what the notch and the home bar cover, in the canvas's own pixels */
+export const safe = { l: 0, b: 0 };
+class Art { constructor(g, W, H) { this.g = g; this.W = W; this.H = H; const u = this.u = min(W / 100, H / 56.25) * (W < H ? 1.9 : 1); this.m = max(u * 4.2, safe.l); this.a = u * min(1, (W - u * 2.8 - this.m) / (u * 72)); this.B = H - (W < H ? u * 9 : 0) - safe.b; this.glow = [0, 0, 0, 0]; this.gc = [1, .6, .2]; this.make?.(); } }
 // ---- Tansy: the name stands on a hill, and jumps when the pumpkin goes by
 class Tansy extends Art {
   crest(x) { const q = x / this.u; return this.B - this.u * (22.4 + 5.6 * exp(-(((q - 25) / 25) ** 2)) + 1.8 * exp(-(((q - 94) / 13) ** 2))); } tilt(x) { return (this.crest(x + 4) - this.crest(x - 4)) / 8; }

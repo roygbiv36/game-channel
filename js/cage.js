@@ -6,7 +6,9 @@ export class Cage {
     const f = this.f = document.createElement('iframe'); f.allow = "gamepad; autoplay; fullscreen 'none'"; f.title = game.title; f.tabIndex = -1; box.append(f); try { this.fit(f.contentWindow); } catch { } f.addEventListener('load', () => { this.loaded = performance.now(); }); f.src = src; this.watch(); }
   get w() { try { return this.f.contentWindow?.document ? this.f.contentWindow : null; } catch { return null; } }
   /** a page inside can move on to another page: whenever the window is a new one, fit it out again */
-  watch() { clearInterval(this.eye); this.eye = setInterval(() => { const w = this.w; if (!w || w.location.href === 'about:blank') return; if (!w.__cage) this.fit(w); if (w.document !== this.doc) { this.doc = w.document; this.ears(w); } }, 8); }
+  watch() { clearInterval(this.eye); this.eye = setInterval(() => { const w = this.w; if (!w || w.location.href === 'about:blank') return; if (!w.__cage) this.fit(w); if (w.document !== this.doc) { this.doc = w.document; this.ears(w); this.edges(); } }, 8); }
+  /** a page in a frame is not told where the notch and the round corners are, so it is told here */
+  edges() { const r = this.w?.document.documentElement; if (!r || !this.on.edges) return; const e = this.on.edges(); for (const k in e) r.style.setProperty('--s' + k, e[k] + 'px'); try { this.w.dispatchEvent(new this.w.Event('resize')); } catch { } }
   fit(w) { const C = this, real = { raf: w.requestAnimationFrame.bind(w), caf: w.cancelAnimationFrame.bind(w), st: w.setTimeout.bind(w), ct: w.clearTimeout.bind(w), si: w.setInterval.bind(w), now: w.performance.now.bind(w.performance) }; w.__cage = true; C.real = real; C.lost = 0; C.held.clear(); C.late.clear(); let id = 1e6; const live = new Map();
     C.go = (n, cb) => live.set(n, real.raf(t => { live.delete(n); if (C.frozen) C.held.set(n, cb); else cb(t - C.lost); }));
     w.requestAnimationFrame = cb => { const n = ++id; if (C.frozen) C.held.set(n, cb); else C.go(n, cb); return n; }; w.cancelAnimationFrame = n => { C.held.delete(n); if (live.has(n)) { real.caf(live.get(n)); live.delete(n); } };
@@ -23,6 +25,8 @@ export class Cage {
   }
   /** ears go on the page itself, before any of the game's own */
   ears(w) { const C = this; for (const k of ['keydown', 'keyup']) w.addEventListener(k, e => C.key(e, k === 'keydown'), true); w.addEventListener('keypress', e => { if (C.frozen) { e.preventDefault(); e.stopImmediatePropagation(); } }, true); for (const k of ['blur', 'visibilitychange']) w.addEventListener(k, e => { if (C.frozen) e.stopImmediatePropagation(); }, true); w.addEventListener('error', () => C.errors++); for (const k of ['pointermove', 'pointerdown', 'mousemove']) w.addEventListener(k, e => { if (e.isTrusted) C.on.mouse?.(e); }, true); let had = false; w.document.addEventListener('pointerlockchange', () => { const on = !!w.document.pointerLockElement; if (had && !on && !C.gave && !C.frozen) C.on.open(); had = on; C.gave = false; }); if (C.pad?.raw) C.tell('gamepadconnected'); if (document.activeElement === this.f || document.activeElement === document.body) this.focus(); }
+  /** keys, pad or touch: so its own pages can name the right buttons */
+  told(h) { this.hand = h; try { this.w?.__hand?.(h); } catch { } }
   focus() { this.f.focus({ preventScroll: true }); try { this.w.focus(); } catch { } }
   tell(k) { const w = this.w; if (!w) return; const e = new w.Event(k); try { Object.defineProperty(e, 'gamepad', { value: this.pads()[0] || { index: 0 } }); } catch { } w.dispatchEvent(e); }
   // ---- keys

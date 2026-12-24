@@ -1,8 +1,8 @@
 @font-face{font-family:Anybody;src:url(../fonts/anybody.woff2);font-weight:100 900;font-stretch:50% 150%;font-display:block}
 @font-face{font-family:Chango;src:url(../fonts/chango.woff2);font-display:block}@font-face{font-family:"New Rocker";src:url(../fonts/rocker.woff2);font-display:block}@font-face{font-family:Cinzel;src:url(../fonts/cinzel.woff2);font-weight:900;font-display:block}@font-face{font-family:Sancreek;src:url(../fonts/sancreek.woff2);font-display:block}
 /* one unit, a hundredth of a 16:9 picture's width. js/art.js counts in the same one */
-:root{--u:min(1vw,1.7778vh);--hue:#ff8a1f;--ink:#14121c;--pale:#fff;--edge:calc(var(--u)*4.2);--snap:cubic-bezier(.2,1.5,.35,1)}
-@media (orientation:portrait){:root{--u:1.9vw;--edge:calc(var(--u)*3)}}
+:root{--u:min(1vw,1.7778vh);--hue:#ff8a1f;--ink:#14121c;--pale:#fff;--edge:max(calc(var(--u)*4.2),env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));--snap:cubic-bezier(.2,1.5,.35,1)}
+@media (orientation:portrait){:root{--u:1.9vw;--edge:max(calc(var(--u)*3),14px)}}
 *{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden;background:#000;color:#fff;font-family:Anybody,"Arial Black",sans-serif;font-weight:640;font-stretch:90%;user-select:none;-webkit-user-select:none;touch-action:none;overscroll-behavior:none}
 button{font:inherit;font-stretch:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}button:focus{outline:none}.nomouse,.nomouse *{cursor:none!important}
 #box,#set,#tube,#over{position:fixed;inset:0}#box{z-index:1;display:none}#box.on{display:block}#box iframe,#box video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}#box.pad iframe{pointer-events:none}
@@ -27,3 +27,15 @@ h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#
 @media (orientation:portrait){#band{height:calc(var(--u)*26)}#card{width:auto;right:var(--edge)}#prompts{top:auto;bottom:calc(var(--u)*10);right:auto;left:var(--edge);flex-direction:row}.wait #says,.off #says{white-space:normal}#how{top:auto;bottom:calc(var(--u)*8);left:var(--edge);right:auto}}
 @media (prefers-reduced-motion:reduce){#card.in,#menu.on,#menu.on #rows,#needle.jolt{animation:none}*{transition-duration:.01s!important}}
 .touch #mkeys{display:none}
+
+/* fingers and phones */
+#facts .how{display:inline-flex;align-items:center;gap:.55em;white-space:nowrap}.touch #tip{top:52px}
+#safe{position:fixed;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+.touch .pr{min-height:44px;padding:.3em 1.05em}.touch #rows button{min-height:44px}.touch #rows .vol i{width:calc(var(--u)*1.7);height:calc(var(--u)*3)}.touch #rows .vol{padding:8px 0}.touch #how{font-size:max(calc(var(--u)*1.9),13.5px);gap:calc(var(--u)*.55) calc(var(--u)*1.2);padding:calc(var(--u)*1.5) calc(var(--u)*1.9)}.touch #facts{font-size:max(calc(var(--u)*1.75),13px)}.touch #says{font-size:max(calc(var(--u)*2.35),15px)}
+.touch #dial{overflow-x:auto;touch-action:pan-x;scrollbar-width:none}.touch #dial::-webkit-scrollbar{display:none}.touch #dial button{touch-action:pan-x;font-size:max(calc(var(--u)*2.3),14px)}.touch #tab{touch-action:none}
+#band{padding-bottom:env(safe-area-inset-bottom,0px);height:calc(var(--u)*17 + env(safe-area-inset-bottom,0px))}#dial{bottom:calc(var(--u)*2.5 + env(safe-area-inset-bottom,0px))}#bar{bottom:calc(var(--u)*3.4 + env(safe-area-inset-bottom,0px))}#bug{padding-top:calc(var(--u)*2.4 + env(safe-area-inset-top,0px))}
+#film::after{content:"";position:absolute;inset:-18px 0 0}
+/* a game with something of its own at the top centre has the tab at the left, under its bar */
+@media (orientation:landscape){.touch #tab.side{left:calc(env(safe-area-inset-left,0px) + 6px);top:50px;transform:none;height:40px;padding:0 14px 4px;font-size:15px}}
+@media (orientation:portrait){#band{height:calc(var(--u)*26 + env(safe-area-inset-bottom,0px))}#prompts{bottom:calc(var(--u)*10 + env(safe-area-inset-bottom,0px))}#menu h2{top:calc(var(--u)*4.2 + env(safe-area-inset-top,0px))}#rows{top:calc(var(--u)*14 + env(safe-area-inset-top,0px))}#how{bottom:calc(var(--u)*5 + env(safe-area-inset-bottom,0px))}
+.touch.strip{background:var(--ink)}.touch.strip #box{top:calc(44px + env(safe-area-inset-top,0px))}.touch.strip #tab{top:env(safe-area-inset-top,0px)}.touch.strip #tip{top:calc(52px + env(safe-area-inset-top,0px))}}
