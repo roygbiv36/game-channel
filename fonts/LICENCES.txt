@@ -1,2 +1,2 @@
 These typefaces are used under the SIL Open Font License 1.1, https://openfontlicense.org
-Anybody (Tyler Finck), Chango (Fontstage), New Rocker (Pablo Impallari, Brenda Gallo, Rodrigo Fuenzalida), Cinzel (Natanael Gama), Sancreek (Vernon Adams), Yuji Syuku (Kinuta Font Factory), Caprasimo (Phaedra Charles, Flavia Zimbardi)
+Anybody (Tyler Finck), Chango (Fontstage), New Rocker (Pablo Impallari, Brenda Gallo, Rodrigo Fuenzalida), Cinzel (Natanael Gama), Sancreek (Vernon Adams), Yuji Syuku (Kinuta Font Factory), Caprasimo (Phaedra Charles, Flavia Zimbardi), Nunito (The Nunito Project Authors)
