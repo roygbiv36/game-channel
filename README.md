@@ -14,6 +14,7 @@ To put another game on: give its repository the topic `game-channel` and turn on
 |---|---|---|---|
 | **The Walking Light** | A bright meadow above the clouds, where beams of sunlight go for walks. The first few minutes, on foot | [Play](https://roygbiv36.github.io/the-walking-light/) | [the-walking-light](https://github.com/roygbiv36/the-walking-light) |
 | **No Refunds** | A goat in a shop coat, a talking till and a furniture store that builds itself wrong. The first rooms | [Play](https://roygbiv36.github.io/no-refunds/) | [no-refunds](https://github.com/roygbiv36/no-refunds) |
+| **Slope** | Modern combined arms in real time: tanks, infantry, artillery, helicopters, jets and drones, NATO against Russia, on any place on Earth | [Play](https://roygbiv36.github.io/slope/) | [slope](https://github.com/roygbiv36/slope) |
 | **Heirloom** | An old apple farm in the Hudson Valley. Early look: a whole day on the farm is open | [Play](https://roygbiv36.github.io/heirloom/) | [heirloom](https://github.com/roygbiv36/heirloom) |
 | **Maud Goes to Sea** | An old goatherd, a small round monk who sings, and the hill that gets up and copies them. Four of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
 | **Distant Cousins** | A small fish with a hungry mouth in a bowl gone green. Where it grazes, the water clears. A first look | [Play](https://roygbiv36.github.io/distant-cousins/) | [distant-cousins](https://github.com/roygbiv36/distant-cousins) |

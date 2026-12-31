@@ -3,6 +3,112 @@
   "topic": "game-channel",
   "games": [
     {
+      "id": "slope",
+      "tall": true,
+      "repo": "slope",
+      "title": "Slope",
+      "says": "Choose any place on Earth. Take the ground and hold it.",
+      "note": "New game: early version",
+      "colour": "#8fd0ea",
+      "ink": "#14181a",
+      "pale": "#f3eedd",
+      "pad": [
+        [
+          "ls",
+          "Move the view"
+        ],
+        [
+          "rs",
+          "Turn and tilt"
+        ],
+        [
+          "lt",
+          "Further away"
+        ],
+        [
+          "rt",
+          "Closer"
+        ],
+        [
+          "a",
+          "Select; hold for a circle"
+        ],
+        [
+          "x",
+          "Move or attack"
+        ],
+        [
+          "y",
+          "Hunt"
+        ],
+        [
+          "b",
+          "Cancel"
+        ],
+        [
+          "dpad",
+          "Orders, cards, speed"
+        ],
+        [
+          "start",
+          "Pause and settings"
+        ]
+      ],
+      "keys": [
+        [
+          "Left click",
+          "Select; drag a box for many"
+        ],
+        [
+          "Right click",
+          "Move or attack"
+        ],
+        [
+          "W A S D",
+          "Move the view"
+        ],
+        [
+          "Wheel, swipe",
+          "Closer, further"
+        ],
+        [
+          "Option + drag",
+          "Turn and tilt"
+        ],
+        [
+          "Space",
+          "Pause"
+        ],
+        [
+          "Esc",
+          "Cancel, then settings"
+        ]
+      ],
+      "short": "Slope",
+      "touch": [
+        [
+          "Tap a unit",
+          "Select"
+        ],
+        [
+          "Tap the ground",
+          "Move; an enemy: attack"
+        ],
+        [
+          "One finger",
+          "Move the view"
+        ],
+        [
+          "Two fingers",
+          "Closer, further, turn"
+        ],
+        [
+          "Hold and drag",
+          "Select many"
+        ]
+      ]
+    },
+    {
       "id": "heirloom",
       "tall": true,
       "repo": "heirloom",
